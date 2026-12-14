@@ -1,0 +1,11 @@
+{
+  "document_id": "document_010",
+  "patient_name": "Margaret Rodriguez",
+  "date_of_birth": "1982-03-17",
+  "member_id": "MEM-93748",
+  "diagnosis_code": "M17.11",
+  "date_of_service": "2024-11-10",
+  "provider_name": "Clearview Diagnostic Center",
+  "insurance_provider": "Cigna Health Network",
+  "claim_amount": 2419.66
+}

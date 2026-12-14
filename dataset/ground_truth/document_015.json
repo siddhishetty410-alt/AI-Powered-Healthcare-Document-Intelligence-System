@@ -1,0 +1,11 @@
+{
+  "document_id": "document_015",
+  "patient_name": "Charles Thomas",
+  "date_of_birth": "1965-08-26",
+  "member_id": "MEM-22704",
+  "diagnosis_code": "J02.9",
+  "date_of_service": "2025-04-04",
+  "provider_name": "Greenfield Medical Group",
+  "insurance_provider": "Kaiser Permanente Plans",
+  "claim_amount": 6440.14
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_051",
+  "patient_name": "Linda Brown",
+  "date_of_birth": "1996-04-11",
+  "member_id": "MEM-34267",
+  "diagnosis_code": "K21.0",
+  "date_of_service": "2024-12-18",
+  "provider_name": "Valley Medical Associates",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 4256.02
+}

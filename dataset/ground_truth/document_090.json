@@ -1,0 +1,11 @@
+{
+  "document_id": "document_090",
+  "patient_name": "Lisa Thompson",
+  "date_of_birth": "1991-09-01",
+  "member_id": "MEM-45054",
+  "diagnosis_code": "Z00.00",
+  "date_of_service": "2026-11-27",
+  "provider_name": "Sunrise Family Clinic",
+  "insurance_provider": null,
+  "claim_amount": null
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_063",
+  "patient_name": "Daniel Thomas",
+  "date_of_birth": "1957-01-21",
+  "member_id": "MEM-30758",
+  "diagnosis_code": "I10",
+  "date_of_service": "2026-04-23",
+  "provider_name": "Oakwood Family Medicine",
+  "insurance_provider": "BlueCross BlueShield Health",
+  "claim_amount": 8350.93
+}

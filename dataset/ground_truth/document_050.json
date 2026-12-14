@@ -1,0 +1,11 @@
+{
+  "document_id": "document_050",
+  "patient_name": "Daniel Davis",
+  "date_of_birth": "1969-11-19",
+  "member_id": "MEM-79588",
+  "diagnosis_code": "E11.9",
+  "date_of_service": "2025-08-18",
+  "provider_name": "Greenfield Medical Group",
+  "insurance_provider": "Molina Medical Insurance",
+  "claim_amount": 5062.25
+}

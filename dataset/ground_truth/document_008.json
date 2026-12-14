@@ -1,0 +1,11 @@
+{
+  "document_id": "document_008",
+  "patient_name": "Thomas Thomas",
+  "date_of_birth": "1955-01-28",
+  "member_id": "MEM-30969",
+  "diagnosis_code": "G43.909",
+  "date_of_service": "2024-03-21",
+  "provider_name": "Northside Medical Plaza",
+  "insurance_provider": "Anthem Health Services",
+  "claim_amount": 9006.67
+}

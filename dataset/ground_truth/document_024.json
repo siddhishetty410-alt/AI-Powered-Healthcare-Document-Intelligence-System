@@ -1,0 +1,11 @@
+{
+  "document_id": "document_024",
+  "patient_name": "Michael Thompson",
+  "date_of_birth": "1990-05-17",
+  "member_id": "MEM-16658",
+  "diagnosis_code": "J06.9",
+  "date_of_service": "2025-05-28",
+  "provider_name": "Northside Medical Plaza",
+  "insurance_provider": "Anthem Health Services",
+  "claim_amount": 12465.82
+}

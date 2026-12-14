@@ -1,0 +1,11 @@
+{
+  "document_id": "document_066",
+  "patient_name": "Karen Jones",
+  "date_of_birth": "1978-09-16",
+  "member_id": "MEM-81228",
+  "diagnosis_code": "J45.909",
+  "date_of_service": "2025-06-18",
+  "provider_name": "Summit Regional Hospital",
+  "insurance_provider": "Kaiser Permanente Plans",
+  "claim_amount": 13063.58
+}

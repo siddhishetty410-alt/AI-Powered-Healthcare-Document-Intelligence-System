@@ -1,0 +1,11 @@
+{
+  "document_id": "document_013",
+  "patient_name": "Nancy Lee",
+  "date_of_birth": "1973-08-17",
+  "member_id": "MEM-39451",
+  "diagnosis_code": "J06.9",
+  "date_of_service": "2025-02-08",
+  "provider_name": "Lakeside Health Center",
+  "insurance_provider": null,
+  "claim_amount": 8886.38
+}

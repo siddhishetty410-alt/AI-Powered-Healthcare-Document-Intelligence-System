@@ -1,0 +1,11 @@
+{
+  "document_id": "document_094",
+  "patient_name": "Michael Martinez",
+  "date_of_birth": "1963-03-25",
+  "member_id": "MEM-25726",
+  "diagnosis_code": "Z00.00",
+  "date_of_service": "2025-05-11",
+  "provider_name": "Summit Regional Hospital",
+  "insurance_provider": "Anthem Health Services",
+  "claim_amount": 2759.07
+}

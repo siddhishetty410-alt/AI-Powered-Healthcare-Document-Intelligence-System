@@ -1,0 +1,60 @@
+# =====================================================
+# DocuMind AI — Python Dependencies
+# =====================================================
+# Install with: pip install -r requirements.txt
+#
+# Minimum Python version: 3.11
+
+# --- Web Framework ---
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12         # Required for file uploads in FastAPI
+
+# --- Data Validation ---
+pydantic==2.10.2
+pydantic-settings==2.6.1         # Loads settings from .env files
+
+# --- Database ---
+sqlalchemy==2.0.36
+aiosqlite==0.20.0                # Async SQLite support (optional)
+# psycopg2-binary==2.9.10        # Uncomment for PostgreSQL
+
+# --- Document Processing ---
+PyMuPDF==1.24.14                 # PDF to image conversion (fitz)
+Pillow==11.0.0                   # Image processing
+opencv-python-headless==4.10.0.84  # Image preprocessing (headless = no GUI)
+numpy==1.26.4
+
+# --- OCR ---
+pytesseract==0.3.13              # Python wrapper for Tesseract OCR
+# paddleocr==2.9.1               # Alternative: PaddleOCR (heavier install)
+
+# --- LLM ---
+openai==1.57.2                   # OpenAI API client (also works with compatible APIs)
+# anthropic==0.40.0              # Uncomment for Anthropic Claude
+
+# --- Embeddings and RAG ---
+sentence-transformers==3.3.1     # Embedding models
+faiss-cpu==1.9.0.post1           # FAISS vector search
+rank-bm25==0.2.2                 # BM25 keyword retrieval
+# chromadb==0.5.20               # Alternative: ChromaDB vector store
+
+# --- Data Analysis & Evaluation ---
+pandas==2.2.3
+scikit-learn==1.5.2
+
+# --- Frontend ---
+streamlit==1.40.2
+plotly==5.24.1
+
+# --- Document Generation (dataset) ---
+reportlab==4.2.5                 # PDF generation for synthetic dataset
+
+# --- Testing ---
+pytest==8.3.4
+pytest-asyncio==0.24.0
+httpx==0.28.0                    # Required by FastAPI TestClient
+
+# --- Utilities ---
+python-dotenv==1.0.1             # Load .env files
+rich==13.9.4                     # Pretty terminal output

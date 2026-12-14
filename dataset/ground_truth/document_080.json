@@ -1,0 +1,11 @@
+{
+  "document_id": "document_080",
+  "patient_name": "Susan Brown",
+  "date_of_birth": "1993-06-18",
+  "member_id": "MEM-62184",
+  "diagnosis_code": "I10",
+  "date_of_service": "2026-06-02",
+  "provider_name": "Valley Medical Associates",
+  "insurance_provider": "United Healthcare Solutions",
+  "claim_amount": 14242.81
+}

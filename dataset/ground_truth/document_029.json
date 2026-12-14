@@ -1,0 +1,11 @@
+{
+  "document_id": "document_029",
+  "patient_name": "Robert Rodriguez",
+  "date_of_birth": "1972-11-17",
+  "member_id": "MEM-80282",
+  "diagnosis_code": "E11.9",
+  "date_of_service": "2025-11-27",
+  "provider_name": "City General Hospital",
+  "insurance_provider": "United Healthcare Solutions",
+  "claim_amount": 13174.02
+}

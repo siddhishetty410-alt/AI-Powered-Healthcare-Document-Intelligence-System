@@ -1,0 +1,11 @@
+{
+  "document_id": "document_099",
+  "patient_name": "David Lee",
+  "date_of_birth": "1970-03-15",
+  "member_id": "MEM-92756",
+  "diagnosis_code": "I10",
+  "date_of_service": "2024-08-15",
+  "provider_name": "Riverside Community Hospital",
+  "insurance_provider": "WellCare Health Plans",
+  "claim_amount": 984.16
+}

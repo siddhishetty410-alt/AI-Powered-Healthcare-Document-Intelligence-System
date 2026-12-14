@@ -1,0 +1,11 @@
+{
+  "document_id": "document_071",
+  "patient_name": "William Anderson",
+  "date_of_birth": "1966-11-01",
+  "member_id": "MEM-81643",
+  "diagnosis_code": "M54.5",
+  "date_of_service": "2025-05-22",
+  "provider_name": "Metro Health Medical Center",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 14186.75
+}

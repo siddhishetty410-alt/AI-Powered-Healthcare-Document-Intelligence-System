@@ -1,0 +1,11 @@
+{
+  "document_id": "document_006",
+  "patient_name": "Nancy Hernandez",
+  "date_of_birth": "1999-01-08",
+  "member_id": "MEM-45093",
+  "diagnosis_code": "J06.9",
+  "date_of_service": "2024-06-13",
+  "provider_name": "Valley Medical Associates",
+  "insurance_provider": "WellCare Health Plans",
+  "claim_amount": 13164.06
+}

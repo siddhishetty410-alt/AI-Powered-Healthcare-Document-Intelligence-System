@@ -1,0 +1,11 @@
+{
+  "document_id": "document_082",
+  "patient_name": "James Rodriguez",
+  "date_of_birth": "1959-03-18",
+  "member_id": "MEM-96646",
+  "diagnosis_code": "H66.90",
+  "date_of_service": "2025-03-04",
+  "provider_name": "City General Hospital",
+  "insurance_provider": null,
+  "claim_amount": 370.68
+}

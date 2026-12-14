@@ -1,0 +1,11 @@
+{
+  "document_id": "document_040",
+  "patient_name": "Richard Thomas",
+  "date_of_birth": "1950-06-10",
+  "member_id": "MEM-81582",
+  "diagnosis_code": "G43.909",
+  "date_of_service": "2025-07-18",
+  "provider_name": "Clearview Diagnostic Center",
+  "insurance_provider": "Cigna Health Network",
+  "claim_amount": 7400.21
+}

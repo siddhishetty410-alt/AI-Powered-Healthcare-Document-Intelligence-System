@@ -1,0 +1,11 @@
+{
+  "document_id": "document_041",
+  "patient_name": "David Thompson",
+  "date_of_birth": "1993-07-24",
+  "member_id": "MEM-91560",
+  "diagnosis_code": "M17.11",
+  "date_of_service": "2024-08-05",
+  "provider_name": "City General Hospital",
+  "insurance_provider": "Anthem Health Services",
+  "claim_amount": 8939.61
+}

@@ -1,0 +1,12 @@
+OK Config loaded: app=DocuMind AI, llm=mock, ocr=mock
+OK Database tables created
+OK FastAPI app created: DocuMind AI
+OK Routes registered: 5
+MISSING Endpoint: /health
+MISSING Endpoint: /api/upload-document
+MISSING Endpoint: /api/extract
+MISSING Endpoint: /api/documents
+MISSING Endpoint: /api/evaluation
+MISSING Endpoint: /api/rag/query
+OK OCR engine: MockOCREngine, available=True
+OK Extraction: fields=8 validation=True

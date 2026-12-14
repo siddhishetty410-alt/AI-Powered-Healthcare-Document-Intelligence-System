@@ -1,0 +1,11 @@
+{
+  "document_id": "document_004",
+  "patient_name": "Robert Moore",
+  "date_of_birth": "1968-11-20",
+  "member_id": "MEM-19116",
+  "diagnosis_code": "Z00.00",
+  "date_of_service": "2025-10-07",
+  "provider_name": "Northside Medical Plaza",
+  "insurance_provider": "Cigna Health Network",
+  "claim_amount": 11630.06
+}

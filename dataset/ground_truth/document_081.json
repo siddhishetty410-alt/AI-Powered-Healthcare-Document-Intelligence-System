@@ -1,0 +1,11 @@
+{
+  "document_id": "document_081",
+  "patient_name": "Mary Hernandez",
+  "date_of_birth": "1965-03-26",
+  "member_id": "MEM-82641",
+  "diagnosis_code": "K21.0",
+  "date_of_service": "2026-04-03",
+  "provider_name": "Clearview Diagnostic Center",
+  "insurance_provider": "Cigna Health Network",
+  "claim_amount": 12223.84
+}

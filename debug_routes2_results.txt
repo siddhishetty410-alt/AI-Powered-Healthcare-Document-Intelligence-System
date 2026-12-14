@@ -1,0 +1,14 @@
+Routes in fresh create_app(): 13
+  ['GET'] /health
+  ['POST'] /api/upload-document
+  ['POST'] /api/extract
+  ['GET'] /api/documents
+  ['GET'] /api/documents/{document_id}
+  ['POST'] /api/review/{document_id}
+  ['GET'] /api/search
+  ['GET'] /api/evaluation
+  ['GET'] /api/evaluation/{experiment_id}
+  ['GET'] /api/model-comparison
+  ['POST'] /api/rag/query
+  ['GET'] /api/rag/status
+  ['GET'] /

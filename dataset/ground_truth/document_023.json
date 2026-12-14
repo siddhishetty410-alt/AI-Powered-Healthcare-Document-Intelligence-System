@@ -1,0 +1,11 @@
+{
+  "document_id": "document_023",
+  "patient_name": "Thomas Smith",
+  "date_of_birth": "1992-09-10",
+  "member_id": "MEM-44664",
+  "diagnosis_code": "J06.9",
+  "date_of_service": "2026-02-05",
+  "provider_name": "Metro Health Medical Center",
+  "insurance_provider": "Molina Medical Insurance",
+  "claim_amount": 2458.4
+}

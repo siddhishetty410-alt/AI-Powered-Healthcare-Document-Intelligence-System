@@ -1,0 +1,11 @@
+{
+  "document_id": "document_065",
+  "patient_name": "Thomas Jones",
+  "date_of_birth": "1954-05-25",
+  "member_id": "MEM-76550",
+  "diagnosis_code": "I10",
+  "date_of_service": "2025-06-26",
+  "provider_name": "City General Hospital",
+  "insurance_provider": "Humana Insurance Corp",
+  "claim_amount": 10931.86
+}

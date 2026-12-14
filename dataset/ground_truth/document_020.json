@@ -1,0 +1,11 @@
+{
+  "document_id": "document_020",
+  "patient_name": "Richard Brown",
+  "date_of_birth": "1986-04-19",
+  "member_id": "MEM-20745",
+  "diagnosis_code": "J45.909",
+  "date_of_service": "2026-01-20",
+  "provider_name": "Northside Medical Plaza",
+  "insurance_provider": "WellCare Health Plans",
+  "claim_amount": 8543.62
+}

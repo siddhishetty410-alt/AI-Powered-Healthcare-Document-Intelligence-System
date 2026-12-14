@@ -1,0 +1,11 @@
+{
+  "document_id": "document_091",
+  "patient_name": "Nancy Gonzalez",
+  "date_of_birth": "1954-03-24",
+  "member_id": "MEM-79531",
+  "diagnosis_code": "K21.0",
+  "date_of_service": "2026-01-03",
+  "provider_name": "Greenfield Medical Group",
+  "insurance_provider": "Anthem Health Services",
+  "claim_amount": null
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_056",
+  "patient_name": "Barbara Johnson",
+  "date_of_birth": "1964-05-23",
+  "member_id": "MEM-69510",
+  "diagnosis_code": "J06.9",
+  "date_of_service": "2025-12-28",
+  "provider_name": "Northside Medical Plaza",
+  "insurance_provider": "Cigna Health Network",
+  "claim_amount": 13870.08
+}

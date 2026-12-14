@@ -1,0 +1,11 @@
+{
+  "document_id": "document_014",
+  "patient_name": "Mary Davis",
+  "date_of_birth": "1954-01-28",
+  "member_id": "MEM-41195",
+  "diagnosis_code": "I10",
+  "date_of_service": "2025-02-17",
+  "provider_name": "Northside Medical Plaza",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 3331.42
+}

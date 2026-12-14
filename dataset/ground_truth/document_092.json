@@ -1,0 +1,11 @@
+{
+  "document_id": "document_092",
+  "patient_name": "Lisa Williams",
+  "date_of_birth": "1953-03-06",
+  "member_id": "MEM-20693",
+  "diagnosis_code": "I10",
+  "date_of_service": "2026-01-22",
+  "provider_name": "Summit Regional Hospital",
+  "insurance_provider": "Anthem Health Services",
+  "claim_amount": 7362.08
+}

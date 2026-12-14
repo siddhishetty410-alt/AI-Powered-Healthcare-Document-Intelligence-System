@@ -1,0 +1,11 @@
+{
+  "document_id": "document_035",
+  "patient_name": "Karen Martin",
+  "date_of_birth": "1999-02-15",
+  "member_id": "MEM-35485",
+  "diagnosis_code": "L30.9",
+  "date_of_service": "2025-11-19",
+  "provider_name": "Southgate Health Clinic",
+  "insurance_provider": "Anthem Health Services",
+  "claim_amount": 7491.5
+}

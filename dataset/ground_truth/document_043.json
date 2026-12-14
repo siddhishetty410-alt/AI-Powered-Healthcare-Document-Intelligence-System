@@ -1,0 +1,11 @@
+{
+  "document_id": "document_043",
+  "patient_name": "Karen Smith",
+  "date_of_birth": "1997-09-02",
+  "member_id": "MEM-18993",
+  "diagnosis_code": "G43.909",
+  "date_of_service": "2025-04-21",
+  "provider_name": "Northside Medical Plaza",
+  "insurance_provider": "BlueCross BlueShield Health",
+  "claim_amount": 11350.36
+}

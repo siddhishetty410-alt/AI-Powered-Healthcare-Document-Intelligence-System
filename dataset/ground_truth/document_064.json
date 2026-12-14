@@ -1,0 +1,11 @@
+{
+  "document_id": "document_064",
+  "patient_name": "Joseph Brown",
+  "date_of_birth": "1991-03-16",
+  "member_id": "MEM-45838",
+  "diagnosis_code": "J45.909",
+  "date_of_service": "2026-05-17",
+  "provider_name": "Summit Regional Hospital",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 3769.4
+}

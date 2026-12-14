@@ -1,0 +1,11 @@
+{
+  "document_id": "document_003",
+  "patient_name": "Jessica Hernandez",
+  "date_of_birth": null,
+  "member_id": "MEM-59797",
+  "diagnosis_code": "J06.9",
+  "date_of_service": "2025-02-03",
+  "provider_name": "Lakeside Health Center",
+  "insurance_provider": "Kaiser Permanente Plans",
+  "claim_amount": 9115.33
+}

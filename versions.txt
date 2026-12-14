@@ -1,0 +1,32 @@
+Name: fastapi
+Version: 0.168.0
+Summary: FastAPI framework, high performance, easy to learn, fast to code, ready for production
+Home-page: https://github.com/fastapi/fastapi
+Author: 
+Author-email: Sebastián Ramírez <tiangolo@gmail.com>
+License-Expression: MIT
+Location: C:\Users\Siddhi Shetty\OneDrive\cyber projects mini\healthcare-document-ai\.venv\Lib\site-packages
+Requires: annotated-doc, anyio, opentelemetry-api, pydantic, starlette, typing-extensions, typing-inspection
+Required-by: 
+---
+Name: starlette
+Version: 1.10.0
+Summary: The little ASGI library that shines.
+Home-page: https://github.com/Kludex/starlette
+Author: 
+Author-email: Tom Christie <tom@tomchristie.com>
+License-Expression: BSD-3-Clause
+Location: C:\Users\Siddhi Shetty\OneDrive\cyber projects mini\healthcare-document-ai\.venv\Lib\site-packages
+Requires: anyio
+Required-by: fastapi, streamlit
+---
+Name: uvicorn
+Version: 0.56.0
+Summary: The lightning-fast ASGI server.
+Home-page: https://uvicorn.dev/
+Author: 
+Author-email: Tom Christie <tom@tomchristie.com>
+License-Expression: BSD-3-Clause
+Location: C:\Users\Siddhi Shetty\OneDrive\cyber projects mini\healthcare-document-ai\.venv\Lib\site-packages
+Requires: click, h11
+Required-by: streamlit

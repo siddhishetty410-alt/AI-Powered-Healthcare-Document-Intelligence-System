@@ -1,0 +1,11 @@
+{
+  "document_id": "document_085",
+  "patient_name": "William Martin",
+  "date_of_birth": "1990-10-18",
+  "member_id": "MEM-88301",
+  "diagnosis_code": "M17.11",
+  "date_of_service": "2026-06-13",
+  "provider_name": "Riverside Community Hospital",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 7657.43
+}

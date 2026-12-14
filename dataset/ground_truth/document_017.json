@@ -1,0 +1,11 @@
+{
+  "document_id": "document_017",
+  "patient_name": "Joseph Moore",
+  "date_of_birth": "1956-01-21",
+  "member_id": "MEM-40982",
+  "diagnosis_code": "M54.5",
+  "date_of_service": "2026-01-03",
+  "provider_name": "Greenfield Medical Group",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 7298.17
+}

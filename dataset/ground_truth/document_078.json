@@ -1,0 +1,11 @@
+{
+  "document_id": "document_078",
+  "patient_name": "Barbara Lee",
+  "date_of_birth": "1976-02-05",
+  "member_id": "MEM-74569",
+  "diagnosis_code": "J06.9",
+  "date_of_service": "2024-01-10",
+  "provider_name": "Metro Health Medical Center",
+  "insurance_provider": "Cigna Health Network",
+  "claim_amount": 13325.8
+}

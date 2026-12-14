@@ -1,0 +1,11 @@
+{
+  "document_id": "document_053",
+  "patient_name": "Karen Brown",
+  "date_of_birth": "1950-10-10",
+  "member_id": "MEM-54657",
+  "diagnosis_code": "M54.5",
+  "date_of_service": "2025-08-15",
+  "provider_name": "City General Hospital",
+  "insurance_provider": "Humana Insurance Corp",
+  "claim_amount": 14124.79
+}

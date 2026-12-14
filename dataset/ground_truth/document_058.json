@@ -1,0 +1,11 @@
+{
+  "document_id": "document_058",
+  "patient_name": "Joseph White",
+  "date_of_birth": "1969-12-13",
+  "member_id": "MEM-74722",
+  "diagnosis_code": "F32.9",
+  "date_of_service": "2025-09-18",
+  "provider_name": "Metro Health Medical Center",
+  "insurance_provider": "WellCare Health Plans",
+  "claim_amount": 741.93
+}

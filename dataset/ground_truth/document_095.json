@@ -1,0 +1,11 @@
+{
+  "document_id": "document_095",
+  "patient_name": "Sarah Thompson",
+  "date_of_birth": null,
+  "member_id": null,
+  "diagnosis_code": "F32.9",
+  "date_of_service": "2026-01-14",
+  "provider_name": "Metro Health Medical Center",
+  "insurance_provider": null,
+  "claim_amount": 8700.02
+}

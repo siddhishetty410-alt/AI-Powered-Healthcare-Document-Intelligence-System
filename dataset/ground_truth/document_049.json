@@ -1,0 +1,11 @@
+{
+  "document_id": "document_049",
+  "patient_name": "Robert Davis",
+  "date_of_birth": "1996-07-16",
+  "member_id": "MEM-72402",
+  "diagnosis_code": "J02.9",
+  "date_of_service": "2026-04-23",
+  "provider_name": "Southgate Health Clinic",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 6805.39
+}

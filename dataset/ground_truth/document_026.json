@@ -1,0 +1,11 @@
+{
+  "document_id": "document_026",
+  "patient_name": "Susan Jackson",
+  "date_of_birth": "1985-03-14",
+  "member_id": "MEM-57795",
+  "diagnosis_code": "Z12.31",
+  "date_of_service": "2024-01-10",
+  "provider_name": "City General Hospital",
+  "insurance_provider": "Kaiser Permanente Plans",
+  "claim_amount": 3269.64
+}

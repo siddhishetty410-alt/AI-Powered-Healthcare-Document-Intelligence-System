@@ -1,0 +1,11 @@
+{
+  "document_id": "document_089",
+  "patient_name": "Thomas Miller",
+  "date_of_birth": "1959-11-16",
+  "member_id": "MEM-82910",
+  "diagnosis_code": "E11.9",
+  "date_of_service": "2024-02-12",
+  "provider_name": "Metro Health Medical Center",
+  "insurance_provider": "Humana Insurance Corp",
+  "claim_amount": 8675.39
+}

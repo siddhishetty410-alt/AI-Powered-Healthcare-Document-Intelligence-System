@@ -1,0 +1,113 @@
+# =====================================================
+# DocuMind AI — .gitignore
+# =====================================================
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Data - generated / uploaded (keep folder structure, not content)
+data/uploaded_documents/*
+!data/uploaded_documents/.gitkeep
+data/rag_index/
+data/evaluation_results/*
+!data/evaluation_results/.gitkeep
+
+# Dataset documents (large binary files)
+dataset/documents/*
+!dataset/documents/.gitkeep
+
+# OCR outputs
+dataset/ocr_outputs/*
+!dataset/ocr_outputs/.gitkeep
+
+# Predictions
+dataset/predictions/*
+!dataset/predictions/.gitkeep
+
+# Experiments - results (keep configs, not raw outputs)
+experiments/**/*.json
+experiments/**/*.csv
+!experiments/**/config.json
+
+# ML Models cache
+.cache/
+*.pkl
+*.h5
+*.pt
+*.pth
+faiss_index/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Docker
+.docker/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Ruff
+.ruff_cache/

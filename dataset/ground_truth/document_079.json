@@ -1,0 +1,11 @@
+{
+  "document_id": "document_079",
+  "patient_name": "Margaret White",
+  "date_of_birth": "1984-07-19",
+  "member_id": "MEM-64379",
+  "diagnosis_code": "J02.9",
+  "date_of_service": "2026-12-05",
+  "provider_name": "Metro Health Medical Center",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 9292.44
+}

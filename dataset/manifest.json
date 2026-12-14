@@ -1,0 +1,802 @@
+[
+  {
+    "document_id": "document_001",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_001.json"
+  },
+  {
+    "document_id": "document_002",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_002.json"
+  },
+  {
+    "document_id": "document_003",
+    "format": "pdf",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_003.json"
+  },
+  {
+    "document_id": "document_004",
+    "format": "png",
+    "document_type": "insurance_member",
+    "difficulty_level": "complex",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_004.json"
+  },
+  {
+    "document_id": "document_005",
+    "format": "png",
+    "document_type": "patient_registration",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_005.json"
+  },
+  {
+    "document_id": "document_006",
+    "format": "pdf",
+    "document_type": "medical_claim",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_006.json"
+  },
+  {
+    "document_id": "document_007",
+    "format": "pdf",
+    "document_type": "insurance_member",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_007.json"
+  },
+  {
+    "document_id": "document_008",
+    "format": "pdf",
+    "document_type": "medical_claim",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_008.json"
+  },
+  {
+    "document_id": "document_009",
+    "format": "pdf",
+    "document_type": "insurance_member",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_009.json"
+  },
+  {
+    "document_id": "document_010",
+    "format": "png",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_010.json"
+  },
+  {
+    "document_id": "document_011",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "complex",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_011.json"
+  },
+  {
+    "document_id": "document_012",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_012.json"
+  },
+  {
+    "document_id": "document_013",
+    "format": "pdf",
+    "document_type": "insurance_member",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_013.json"
+  },
+  {
+    "document_id": "document_014",
+    "format": "pdf",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_014.json"
+  },
+  {
+    "document_id": "document_015",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "complex",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_015.json"
+  },
+  {
+    "document_id": "document_016",
+    "format": "pdf",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_016.json"
+  },
+  {
+    "document_id": "document_017",
+    "format": "png",
+    "document_type": "patient_registration",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_017.json"
+  },
+  {
+    "document_id": "document_018",
+    "format": "pdf",
+    "document_type": "insurance_member",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_018.json"
+  },
+  {
+    "document_id": "document_019",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_019.json"
+  },
+  {
+    "document_id": "document_020",
+    "format": "pdf",
+    "document_type": "medical_claim",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_020.json"
+  },
+  {
+    "document_id": "document_021",
+    "format": "pdf",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_021.json"
+  },
+  {
+    "document_id": "document_022",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_022.json"
+  },
+  {
+    "document_id": "document_023",
+    "format": "pdf",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_023.json"
+  },
+  {
+    "document_id": "document_024",
+    "format": "pdf",
+    "document_type": "billing_statement",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_024.json"
+  },
+  {
+    "document_id": "document_025",
+    "format": "pdf",
+    "document_type": "medical_claim",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_025.json"
+  },
+  {
+    "document_id": "document_026",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_026.json"
+  },
+  {
+    "document_id": "document_027",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_027.json"
+  },
+  {
+    "document_id": "document_028",
+    "format": "png",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_028.json"
+  },
+  {
+    "document_id": "document_029",
+    "format": "pdf",
+    "document_type": "billing_statement",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_029.json"
+  },
+  {
+    "document_id": "document_030",
+    "format": "pdf",
+    "document_type": "billing_statement",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_030.json"
+  },
+  {
+    "document_id": "document_031",
+    "format": "png",
+    "document_type": "insurance_member",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_031.json"
+  },
+  {
+    "document_id": "document_032",
+    "format": "png",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_032.json"
+  },
+  {
+    "document_id": "document_033",
+    "format": "pdf",
+    "document_type": "insurance_member",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_033.json"
+  },
+  {
+    "document_id": "document_034",
+    "format": "pdf",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_034.json"
+  },
+  {
+    "document_id": "document_035",
+    "format": "pdf",
+    "document_type": "medical_claim",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_035.json"
+  },
+  {
+    "document_id": "document_036",
+    "format": "png",
+    "document_type": "patient_registration",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_036.json"
+  },
+  {
+    "document_id": "document_037",
+    "format": "pdf",
+    "document_type": "insurance_member",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_037.json"
+  },
+  {
+    "document_id": "document_038",
+    "format": "pdf",
+    "document_type": "insurance_member",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_038.json"
+  },
+  {
+    "document_id": "document_039",
+    "format": "pdf",
+    "document_type": "medical_claim",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_039.json"
+  },
+  {
+    "document_id": "document_040",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_040.json"
+  },
+  {
+    "document_id": "document_041",
+    "format": "pdf",
+    "document_type": "insurance_member",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_041.json"
+  },
+  {
+    "document_id": "document_042",
+    "format": "png",
+    "document_type": "insurance_member",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_042.json"
+  },
+  {
+    "document_id": "document_043",
+    "format": "png",
+    "document_type": "patient_registration",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_043.json"
+  },
+  {
+    "document_id": "document_044",
+    "format": "png",
+    "document_type": "insurance_member",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_044.json"
+  },
+  {
+    "document_id": "document_045",
+    "format": "png",
+    "document_type": "medical_claim",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_045.json"
+  },
+  {
+    "document_id": "document_046",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_046.json"
+  },
+  {
+    "document_id": "document_047",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_047.json"
+  },
+  {
+    "document_id": "document_048",
+    "format": "pdf",
+    "document_type": "billing_statement",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_048.json"
+  },
+  {
+    "document_id": "document_049",
+    "format": "pdf",
+    "document_type": "medical_claim",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_049.json"
+  },
+  {
+    "document_id": "document_050",
+    "format": "png",
+    "document_type": "insurance_member",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_050.json"
+  },
+  {
+    "document_id": "document_051",
+    "format": "pdf",
+    "document_type": "billing_statement",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_051.json"
+  },
+  {
+    "document_id": "document_052",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_052.json"
+  },
+  {
+    "document_id": "document_053",
+    "format": "pdf",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "complex",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_053.json"
+  },
+  {
+    "document_id": "document_054",
+    "format": "png",
+    "document_type": "insurance_member",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_054.json"
+  },
+  {
+    "document_id": "document_055",
+    "format": "pdf",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_055.json"
+  },
+  {
+    "document_id": "document_056",
+    "format": "png",
+    "document_type": "insurance_member",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_056.json"
+  },
+  {
+    "document_id": "document_057",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_057.json"
+  },
+  {
+    "document_id": "document_058",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_058.json"
+  },
+  {
+    "document_id": "document_059",
+    "format": "png",
+    "document_type": "billing_statement",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_059.json"
+  },
+  {
+    "document_id": "document_060",
+    "format": "pdf",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_060.json"
+  },
+  {
+    "document_id": "document_061",
+    "format": "png",
+    "document_type": "insurance_member",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_061.json"
+  },
+  {
+    "document_id": "document_062",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_062.json"
+  },
+  {
+    "document_id": "document_063",
+    "format": "pdf",
+    "document_type": "insurance_member",
+    "difficulty_level": "complex",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_063.json"
+  },
+  {
+    "document_id": "document_064",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "complex",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_064.json"
+  },
+  {
+    "document_id": "document_065",
+    "format": "png",
+    "document_type": "service_record",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_065.json"
+  },
+  {
+    "document_id": "document_066",
+    "format": "png",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_066.json"
+  },
+  {
+    "document_id": "document_067",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_067.json"
+  },
+  {
+    "document_id": "document_068",
+    "format": "png",
+    "document_type": "patient_registration",
+    "difficulty_level": "complex",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_068.json"
+  },
+  {
+    "document_id": "document_069",
+    "format": "png",
+    "document_type": "service_record",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_069.json"
+  },
+  {
+    "document_id": "document_070",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_070.json"
+  },
+  {
+    "document_id": "document_071",
+    "format": "png",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_071.json"
+  },
+  {
+    "document_id": "document_072",
+    "format": "png",
+    "document_type": "insurance_member",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_072.json"
+  },
+  {
+    "document_id": "document_073",
+    "format": "pdf",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_073.json"
+  },
+  {
+    "document_id": "document_074",
+    "format": "png",
+    "document_type": "medical_claim",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_074.json"
+  },
+  {
+    "document_id": "document_075",
+    "format": "pdf",
+    "document_type": "medical_claim",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_075.json"
+  },
+  {
+    "document_id": "document_076",
+    "format": "png",
+    "document_type": "medical_claim",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_076.json"
+  },
+  {
+    "document_id": "document_077",
+    "format": "pdf",
+    "document_type": "insurance_member",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_077.json"
+  },
+  {
+    "document_id": "document_078",
+    "format": "pdf",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_078.json"
+  },
+  {
+    "document_id": "document_079",
+    "format": "png",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_079.json"
+  },
+  {
+    "document_id": "document_080",
+    "format": "png",
+    "document_type": "medical_claim",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_080.json"
+  },
+  {
+    "document_id": "document_081",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_081.json"
+  },
+  {
+    "document_id": "document_082",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_082.json"
+  },
+  {
+    "document_id": "document_083",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_083.json"
+  },
+  {
+    "document_id": "document_084",
+    "format": "png",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_084.json"
+  },
+  {
+    "document_id": "document_085",
+    "format": "pdf",
+    "document_type": "medical_claim",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_085.json"
+  },
+  {
+    "document_id": "document_086",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_086.json"
+  },
+  {
+    "document_id": "document_087",
+    "format": "pdf",
+    "document_type": "medical_claim",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_087.json"
+  },
+  {
+    "document_id": "document_088",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_088.json"
+  },
+  {
+    "document_id": "document_089",
+    "format": "png",
+    "document_type": "service_record",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_089.json"
+  },
+  {
+    "document_id": "document_090",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_090.json"
+  },
+  {
+    "document_id": "document_091",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_091.json"
+  },
+  {
+    "document_id": "document_092",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_092.json"
+  },
+  {
+    "document_id": "document_093",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_093.json"
+  },
+  {
+    "document_id": "document_094",
+    "format": "pdf",
+    "document_type": "patient_registration",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_094.json"
+  },
+  {
+    "document_id": "document_095",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_095.json"
+  },
+  {
+    "document_id": "document_096",
+    "format": "pdf",
+    "document_type": "billing_statement",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_096.json"
+  },
+  {
+    "document_id": "document_097",
+    "format": "pdf",
+    "document_type": "diagnosis_form",
+    "difficulty_level": "incomplete",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_097.json"
+  },
+  {
+    "document_id": "document_098",
+    "format": "png",
+    "document_type": "service_record",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_098.json"
+  },
+  {
+    "document_id": "document_099",
+    "format": "pdf",
+    "document_type": "service_record",
+    "difficulty_level": "noisy",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_099.json"
+  },
+  {
+    "document_id": "document_100",
+    "format": "png",
+    "document_type": "insurance_member",
+    "difficulty_level": "clean",
+    "has_ground_truth": true,
+    "ground_truth_file": "ground_truth/document_100.json"
+  }
+]

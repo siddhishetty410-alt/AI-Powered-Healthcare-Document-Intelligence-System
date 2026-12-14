@@ -1,0 +1,11 @@
+{
+  "document_id": "document_011",
+  "patient_name": "David Thomas",
+  "date_of_birth": "1951-02-12",
+  "member_id": "MEM-41571",
+  "diagnosis_code": "Z12.31",
+  "date_of_service": "2025-04-02",
+  "provider_name": "Clearview Diagnostic Center",
+  "insurance_provider": "United Healthcare Solutions",
+  "claim_amount": 1421.95
+}

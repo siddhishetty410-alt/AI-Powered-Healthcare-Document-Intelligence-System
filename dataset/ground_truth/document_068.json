@@ -1,0 +1,11 @@
+{
+  "document_id": "document_068",
+  "patient_name": "Margaret Jones",
+  "date_of_birth": "1976-11-05",
+  "member_id": "MEM-44737",
+  "diagnosis_code": "E11.9",
+  "date_of_service": "2024-08-26",
+  "provider_name": "Clearview Diagnostic Center",
+  "insurance_provider": "Anthem Health Services",
+  "claim_amount": 9800.07
+}

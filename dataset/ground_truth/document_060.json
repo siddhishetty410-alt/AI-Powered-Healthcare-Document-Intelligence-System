@@ -1,0 +1,11 @@
+{
+  "document_id": "document_060",
+  "patient_name": "Joseph Rodriguez",
+  "date_of_birth": "1961-10-14",
+  "member_id": "MEM-71605",
+  "diagnosis_code": "E11.9",
+  "date_of_service": "2026-08-03",
+  "provider_name": "Greenfield Medical Group",
+  "insurance_provider": "Kaiser Permanente Plans",
+  "claim_amount": 4917.72
+}

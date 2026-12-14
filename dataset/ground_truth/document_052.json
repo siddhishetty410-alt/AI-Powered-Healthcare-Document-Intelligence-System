@@ -1,0 +1,11 @@
+{
+  "document_id": "document_052",
+  "patient_name": "Barbara Brown",
+  "date_of_birth": "1962-05-08",
+  "member_id": "MEM-11854",
+  "diagnosis_code": "L30.9",
+  "date_of_service": "2025-03-10",
+  "provider_name": "Oakwood Family Medicine",
+  "insurance_provider": null,
+  "claim_amount": 4223.52
+}

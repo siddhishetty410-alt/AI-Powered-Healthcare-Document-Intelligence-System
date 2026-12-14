@@ -1,0 +1,11 @@
+{
+  "document_id": "document_098",
+  "patient_name": "John Lee",
+  "date_of_birth": "1954-03-25",
+  "member_id": "MEM-83889",
+  "diagnosis_code": "G43.909",
+  "date_of_service": "2026-08-15",
+  "provider_name": "Clearview Diagnostic Center",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 10264.83
+}

@@ -1,0 +1,30 @@
+Collecting starlette<1.0.0,>=0.46.0
+  Downloading starlette-0.52.1-py3-none-any.whl.metadata (6.3 kB)
+Requirement already satisfied: fastapi<0.120.0,>=0.115.0 in c:\users\siddhi shetty\onedrive\cyber projects mini\healthcare-document-ai\.venv\lib\site-packages (0.115.5)
+Collecting fastapi<0.120.0,>=0.115.0
+  Downloading fastapi-0.119.1-py3-none-any.whl.metadata (28 kB)
+Requirement already satisfied: anyio<5,>=3.6.2 in c:\users\siddhi shetty\onedrive\cyber projects mini\healthcare-document-ai\.venv\lib\site-packages (from starlette<1.0.0,>=0.46.0) (4.16.0)
+Collecting starlette<1.0.0,>=0.46.0
+  Downloading starlette-0.48.0-py3-none-any.whl.metadata (6.3 kB)
+Requirement already satisfied: pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4 in c:\users\siddhi shetty\onedrive\cyber projects mini\healthcare-document-ai\.venv\lib\site-packages (from fastapi<0.120.0,>=0.115.0) (2.14.4)
+Requirement already satisfied: typing-extensions>=4.8.0 in c:\users\siddhi shetty\onedrive\cyber projects mini\healthcare-document-ai\.venv\lib\site-packages (from fastapi<0.120.0,>=0.115.0) (4.16.0)
+Requirement already satisfied: idna>=2.8 in c:\users\siddhi shetty\onedrive\cyber projects mini\healthcare-document-ai\.venv\lib\site-packages (from anyio<5,>=3.6.2->starlette<1.0.0,>=0.46.0) (3.22)
+Requirement already satisfied: annotated-types>=0.6.0 in c:\users\siddhi shetty\onedrive\cyber projects mini\healthcare-document-ai\.venv\lib\site-packages (from pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi<0.120.0,>=0.115.0) (0.8.0)
+Requirement already satisfied: pydantic-core==2.50.5 in c:\users\siddhi shetty\onedrive\cyber projects mini\healthcare-document-ai\.venv\lib\site-packages (from pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi<0.120.0,>=0.115.0) (2.50.5)
+Requirement already satisfied: typing-inspection>=0.4.4 in c:\users\siddhi shetty\onedrive\cyber projects mini\healthcare-document-ai\.venv\lib\site-packages (from pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi<0.120.0,>=0.115.0) (0.4.5)
+Downloading fastapi-0.119.1-py3-none-any.whl (108 kB)
+Downloading starlette-0.48.0-py3-none-any.whl (73 kB)
+Installing collected packages: starlette, fastapi
+  Attempting uninstall: starlette
+    Found existing installation: starlette 0.41.3
+    Uninstalling starlette-0.41.3:
+      Successfully uninstalled starlette-0.41.3
+  Attempting uninstall: fastapi
+    Found existing installation: fastapi 0.115.5
+    Uninstalling fastapi-0.115.5:
+      Successfully uninstalled fastapi-0.115.5
+
+Successfully installed fastapi-0.119.1 starlette-0.48.0
+
+[notice] A new release of pip is available: 25.2 -> 26.3.1
+[notice] To update, run: C:\Users\Siddhi Shetty\OneDrive\cyber projects mini\healthcare-document-ai\.venv\Scripts\python.exe -m pip install --upgrade pip

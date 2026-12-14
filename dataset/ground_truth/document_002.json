@@ -1,0 +1,11 @@
+{
+  "document_id": "document_002",
+  "patient_name": "James Moore",
+  "date_of_birth": "1962-12-21",
+  "member_id": "MEM-38893",
+  "diagnosis_code": "F32.9",
+  "date_of_service": "2026-09-14",
+  "provider_name": "Clearview Diagnostic Center",
+  "insurance_provider": "Humana Insurance Corp",
+  "claim_amount": 12170.04
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_030",
+  "patient_name": "Mary Brown",
+  "date_of_birth": "1988-07-12",
+  "member_id": "MEM-89457",
+  "diagnosis_code": "M17.11",
+  "date_of_service": "2026-06-14",
+  "provider_name": "Metro Health Medical Center",
+  "insurance_provider": "Anthem Health Services",
+  "claim_amount": 13507.65
+}

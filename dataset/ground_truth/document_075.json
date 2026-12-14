@@ -1,0 +1,11 @@
+{
+  "document_id": "document_075",
+  "patient_name": "Sarah Lopez",
+  "date_of_birth": "1983-09-09",
+  "member_id": "MEM-73156",
+  "diagnosis_code": "G43.909",
+  "date_of_service": "2024-05-27",
+  "provider_name": "Riverside Community Hospital",
+  "insurance_provider": "Kaiser Permanente Plans",
+  "claim_amount": 12092.85
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_044",
+  "patient_name": "Nancy Brown",
+  "date_of_birth": "1986-04-15",
+  "member_id": "MEM-58351",
+  "diagnosis_code": "M54.5",
+  "date_of_service": "2026-05-25",
+  "provider_name": "Clearview Diagnostic Center",
+  "insurance_provider": "WellCare Health Plans",
+  "claim_amount": 14461.46
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_033",
+  "patient_name": "Sarah Smith",
+  "date_of_birth": "1969-05-07",
+  "member_id": "MEM-95813",
+  "diagnosis_code": "E11.9",
+  "date_of_service": "2025-10-20",
+  "provider_name": "Summit Regional Hospital",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 6716.07
+}

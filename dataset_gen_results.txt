@@ -1,0 +1,4 @@
+Generated: 100 documents
+Verified:  True
+Difficulty distribution: {'noisy': 30, 'clean': 43, 'incomplete': 20, 'complex': 7}
+Format distribution:     {'pdf': 69, 'png': 31}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_087",
+  "patient_name": "Nancy Thomas",
+  "date_of_birth": "1954-02-27",
+  "member_id": "MEM-22656",
+  "diagnosis_code": "L30.9",
+  "date_of_service": "2024-02-14",
+  "provider_name": "Southgate Health Clinic",
+  "insurance_provider": "Kaiser Permanente Plans",
+  "claim_amount": 12204.77
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_005",
+  "patient_name": "Richard Rodriguez",
+  "date_of_birth": "1979-11-27",
+  "member_id": null,
+  "diagnosis_code": null,
+  "date_of_service": "2025-03-12",
+  "provider_name": "Northside Medical Plaza",
+  "insurance_provider": "Humana Insurance Corp",
+  "claim_amount": null
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_028",
+  "patient_name": "Linda Rodriguez",
+  "date_of_birth": "1960-12-04",
+  "member_id": "MEM-71694",
+  "diagnosis_code": "K21.0",
+  "date_of_service": "2025-01-28",
+  "provider_name": "Valley Medical Associates",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 5342.43
+}

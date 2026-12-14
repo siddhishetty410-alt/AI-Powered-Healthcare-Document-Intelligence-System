@@ -1,0 +1,11 @@
+{
+  "document_id": "document_031",
+  "patient_name": "James Taylor",
+  "date_of_birth": "1984-11-24",
+  "member_id": "MEM-35825",
+  "diagnosis_code": "E11.9",
+  "date_of_service": "2026-12-22",
+  "provider_name": "Greenfield Medical Group",
+  "insurance_provider": "United Healthcare Solutions",
+  "claim_amount": 14240.79
+}

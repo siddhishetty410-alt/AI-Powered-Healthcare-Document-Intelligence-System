@@ -1,0 +1,11 @@
+{
+  "document_id": "document_088",
+  "patient_name": "Sarah Hernandez",
+  "date_of_birth": "1992-02-14",
+  "member_id": "MEM-65435",
+  "diagnosis_code": "H66.90",
+  "date_of_service": "2025-11-25",
+  "provider_name": "Southgate Health Clinic",
+  "insurance_provider": "BlueCross BlueShield Health",
+  "claim_amount": 14530.72
+}

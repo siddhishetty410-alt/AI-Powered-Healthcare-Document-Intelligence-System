@@ -1,0 +1,11 @@
+{
+  "document_id": "document_054",
+  "patient_name": "Karen Williams",
+  "date_of_birth": "1986-11-22",
+  "member_id": null,
+  "diagnosis_code": "I10",
+  "date_of_service": "2024-03-05",
+  "provider_name": "Metro Health Medical Center",
+  "insurance_provider": null,
+  "claim_amount": 1909.01
+}

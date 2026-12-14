@@ -1,0 +1,11 @@
+{
+  "document_id": "document_048",
+  "patient_name": "James Thomas",
+  "date_of_birth": "1970-03-16",
+  "member_id": "MEM-43862",
+  "diagnosis_code": "E11.9",
+  "date_of_service": "2024-06-26",
+  "provider_name": "Riverside Community Hospital",
+  "insurance_provider": "WellCare Health Plans",
+  "claim_amount": 10562.58
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_059",
+  "patient_name": "James Williams",
+  "date_of_birth": "1964-11-27",
+  "member_id": "MEM-98117",
+  "diagnosis_code": "H66.90",
+  "date_of_service": "2026-10-01",
+  "provider_name": "Riverside Community Hospital",
+  "insurance_provider": "WellCare Health Plans",
+  "claim_amount": 747.44
+}

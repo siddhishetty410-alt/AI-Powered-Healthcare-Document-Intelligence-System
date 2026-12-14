@@ -1,0 +1,6 @@
+Direct: 1
+Router: 1
+Health: 1
+Direct paths: ['/hello']
+Router paths: ['/api/test']
+Health paths: ['/health']

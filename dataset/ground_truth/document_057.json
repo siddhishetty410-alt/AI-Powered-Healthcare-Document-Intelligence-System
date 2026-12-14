@@ -1,0 +1,11 @@
+{
+  "document_id": "document_057",
+  "patient_name": "Sarah Davis",
+  "date_of_birth": "1991-03-09",
+  "member_id": "MEM-31747",
+  "diagnosis_code": "G43.909",
+  "date_of_service": "2024-02-02",
+  "provider_name": "Riverside Community Hospital",
+  "insurance_provider": "WellCare Health Plans",
+  "claim_amount": 11272.02
+}

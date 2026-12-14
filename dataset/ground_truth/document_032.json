@@ -1,0 +1,11 @@
+{
+  "document_id": "document_032",
+  "patient_name": "Patricia Martinez",
+  "date_of_birth": "1982-05-22",
+  "member_id": "MEM-48752",
+  "diagnosis_code": "M17.11",
+  "date_of_service": "2025-06-13",
+  "provider_name": "Sunrise Family Clinic",
+  "insurance_provider": "Cigna Health Network",
+  "claim_amount": 6393.63
+}

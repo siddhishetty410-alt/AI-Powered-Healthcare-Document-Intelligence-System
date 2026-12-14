@@ -1,0 +1,11 @@
+{
+  "document_id": "document_025",
+  "patient_name": "Christopher Rodriguez",
+  "date_of_birth": "1960-12-15",
+  "member_id": "MEM-83519",
+  "diagnosis_code": "Z00.00",
+  "date_of_service": "2026-12-14",
+  "provider_name": "Metro Health Medical Center",
+  "insurance_provider": "United Healthcare Solutions",
+  "claim_amount": 14184.01
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_073",
+  "patient_name": "Richard Rodriguez",
+  "date_of_birth": "1950-10-28",
+  "member_id": "MEM-89482",
+  "diagnosis_code": "L30.9",
+  "date_of_service": "2026-12-02",
+  "provider_name": "Summit Regional Hospital",
+  "insurance_provider": "Humana Insurance Corp",
+  "claim_amount": 11669.75
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_012",
+  "patient_name": "John Jones",
+  "date_of_birth": "1992-08-18",
+  "member_id": "MEM-89507",
+  "diagnosis_code": "J45.909",
+  "date_of_service": "2024-05-17",
+  "provider_name": "Valley Medical Associates",
+  "insurance_provider": "Molina Medical Insurance",
+  "claim_amount": 11365.69
+}

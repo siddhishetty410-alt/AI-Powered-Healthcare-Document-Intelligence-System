@@ -1,0 +1,52 @@
+c:\Users\Siddhi Shetty\OneDrive\cyber projects mini\healthcare-document-ai\.venv\Lib\site-packages\pytest_asyncio\plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================================== test session starts ==============================================
+platform win32 -- Python 3.14.0, pytest-9.2.0, pluggy-1.7.0 -- c:\Users\Siddhi Shetty\OneDrive\cyber projects mini\healthcare-document-ai\.venv\Scripts\python.exe
+rootdir: c:\Users\Siddhi Shetty\OneDrive\cyber projects mini\healthcare-document-ai
+configfile: pytest.ini
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 25 items
+
+tests/test_api.py::TestHealthEndpoint::test_health_returns_200 PASSED                                      [  4%]
+tests/test_api.py::TestHealthEndpoint::test_health_contains_app_name PASSED                                [  8%]
+tests/test_api.py::TestHealthEndpoint::test_health_shows_ocr_engine PASSED                                 [ 12%]
+tests/test_api.py::TestDocumentUpload::test_upload_valid_png_returns_201 PASSED                            [ 16%]
+tests/test_api.py::TestDocumentUpload::test_upload_returns_uuid PASSED                                     [ 20%]
+tests/test_api.py::TestDocumentUpload::test_upload_invalid_extension_returns_422 PASSED                    [ 24%]
+tests/test_api.py::TestDocumentUpload::test_upload_csv_rejected PASSED                                     [ 28%]
+tests/test_api.py::TestDocumentList::test_list_returns_200 PASSED                                          [ 32%]
+tests/test_api.py::TestDocumentList::test_list_has_required_fields PASSED                                  [ 36%]
+tests/test_api.py::TestDocumentList::test_list_pagination_params PASSED                                    [ 40%]
+tests/test_api.py::TestDocumentDetail::test_nonexistent_document_returns_404 PASSED                        [ 44%]
+tests/test_api.py::TestDocumentDetail::test_uploaded_document_is_retrievable PASSED                        [ 48%]
+tests/test_api.py::TestExtraction::test_extract_nonexistent_doc_returns_404 PASSED                         [ 52%]
+tests/test_api.py::TestExtraction::test_full_pipeline_upload_then_extract PASSED                           [ 56%]
+tests/test_api.py::TestExtraction::test_duplicate_extraction_returns_409 PASSED                            [ 60%]
+tests/test_api.py::TestHumanReview::test_review_before_extraction_returns_400 PASSED                       [ 64%]
+tests/test_api.py::TestHumanReview::test_review_saves_corrections PASSED                                   [ 68%]
+tests/test_api.py::TestEvaluationEndpoint::test_evaluation_list_returns_200 PASSED                         [ 72%]
+tests/test_api.py::TestEvaluationEndpoint::test_nonexistent_experiment_returns_404 PASSED                  [ 76%]
+tests/test_api.py::TestEvaluationEndpoint::test_model_comparison_returns_200 PASSED                        [ 80%]
+tests/test_api.py::TestSearch::test_search_requires_query PASSED                                           [ 84%]
+tests/test_api.py::TestSearch::test_search_returns_results_structure PASSED                                [ 88%]
+tests/test_api.py::TestRAGEndpoint::test_rag_query_returns_response PASSED                                 [ 92%]
+tests/test_api.py::TestRAGEndpoint::test_rag_query_too_short_rejected PASSED                               [ 96%]
+tests/test_api.py::TestRAGEndpoint::test_rag_status_returns_200 PASSED                                     [100%]
+
+=============================================== warnings summary ================================================
+.venv\Lib\site-packages\starlette\testclient.py:51
+  c:\Users\Siddhi Shetty\OneDrive\cyber projects mini\healthcare-document-ai\.venv\Lib\site-packages\starlette\testclient.py:51: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+tests/test_api.py::TestDocumentUpload::test_upload_invalid_extension_returns_422
+tests/test_api.py::TestDocumentUpload::test_upload_csv_rejected
+  c:\Users\Siddhi Shetty\OneDrive\cyber projects mini\healthcare-document-ai\backend\app\api\documents.py:88: DeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+    _validate_upload(file)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================================== 25 passed, 3 warnings in 9.52s =========================================
+
+Final exit code: 0

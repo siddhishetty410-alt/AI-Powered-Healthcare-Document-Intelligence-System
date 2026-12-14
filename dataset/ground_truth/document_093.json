@@ -1,0 +1,11 @@
+{
+  "document_id": "document_093",
+  "patient_name": "Patricia Lopez",
+  "date_of_birth": "1977-02-10",
+  "member_id": "MEM-73783",
+  "diagnosis_code": "M17.11",
+  "date_of_service": "2026-11-19",
+  "provider_name": "Northside Medical Plaza",
+  "insurance_provider": "Humana Insurance Corp",
+  "claim_amount": 824.45
+}

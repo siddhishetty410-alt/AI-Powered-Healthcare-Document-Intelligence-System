@@ -1,0 +1,11 @@
+{
+  "document_id": "document_037",
+  "patient_name": "Lisa Taylor",
+  "date_of_birth": "1977-09-15",
+  "member_id": "MEM-72216",
+  "diagnosis_code": "F32.9",
+  "date_of_service": "2024-12-28",
+  "provider_name": "Riverside Community Hospital",
+  "insurance_provider": "Cigna Health Network",
+  "claim_amount": 12621.96
+}

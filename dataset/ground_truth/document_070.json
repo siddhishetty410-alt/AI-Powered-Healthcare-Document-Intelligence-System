@@ -1,0 +1,11 @@
+{
+  "document_id": "document_070",
+  "patient_name": "Jessica Jackson",
+  "date_of_birth": "1993-03-06",
+  "member_id": "MEM-60140",
+  "diagnosis_code": "N39.0",
+  "date_of_service": "2024-02-20",
+  "provider_name": "Northside Medical Plaza",
+  "insurance_provider": "Cigna Health Network",
+  "claim_amount": 7540.36
+}

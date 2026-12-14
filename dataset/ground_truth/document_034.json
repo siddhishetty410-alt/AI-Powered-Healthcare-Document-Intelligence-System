@@ -1,0 +1,11 @@
+{
+  "document_id": "document_034",
+  "patient_name": "Jennifer Thompson",
+  "date_of_birth": "1955-05-17",
+  "member_id": "MEM-53933",
+  "diagnosis_code": "J06.9",
+  "date_of_service": "2026-11-20",
+  "provider_name": "Valley Medical Associates",
+  "insurance_provider": "Humana Insurance Corp",
+  "claim_amount": 3485.91
+}

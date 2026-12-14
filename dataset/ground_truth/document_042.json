@@ -1,0 +1,11 @@
+{
+  "document_id": "document_042",
+  "patient_name": "John Anderson",
+  "date_of_birth": "1961-01-09",
+  "member_id": "MEM-69598",
+  "diagnosis_code": "E11.9",
+  "date_of_service": "2025-06-07",
+  "provider_name": "Lakeside Health Center",
+  "insurance_provider": "Anthem Health Services",
+  "claim_amount": 4282.11
+}

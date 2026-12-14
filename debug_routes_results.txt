@@ -1,0 +1,8 @@
+OK Routers imported
+  health routes:     ['/health']
+  documents routes:  ['/api/upload-document', '/api/extract', '/api/documents', '/api/documents/{document_id}', '/api/review/{document_id}', '/api/search']
+  evaluation routes: ['/api/evaluation', '/api/evaluation/{experiment_id}', '/api/model-comparison']
+  rag routes:        ['/api/rag/query', '/api/rag/status']
+
+OK app.routes count: 1
+  ['GET'] /

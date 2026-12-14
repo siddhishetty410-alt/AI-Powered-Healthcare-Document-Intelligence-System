@@ -1,0 +1,11 @@
+{
+  "document_id": "document_007",
+  "patient_name": "Christopher Anderson",
+  "date_of_birth": "1959-05-05",
+  "member_id": "MEM-80644",
+  "diagnosis_code": "I10",
+  "date_of_service": "2024-12-18",
+  "provider_name": "Southgate Health Clinic",
+  "insurance_provider": "WellCare Health Plans",
+  "claim_amount": 6512.24
+}

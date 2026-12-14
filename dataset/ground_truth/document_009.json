@@ -1,0 +1,11 @@
+{
+  "document_id": "document_009",
+  "patient_name": "Thomas Rodriguez",
+  "date_of_birth": "1985-01-22",
+  "member_id": "MEM-80381",
+  "diagnosis_code": "G43.909",
+  "date_of_service": "2026-02-22",
+  "provider_name": "Riverside Community Hospital",
+  "insurance_provider": "Kaiser Permanente Plans",
+  "claim_amount": 1806.55
+}

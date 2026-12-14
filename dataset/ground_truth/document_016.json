@@ -1,0 +1,11 @@
+{
+  "document_id": "document_016",
+  "patient_name": "Christopher Lee",
+  "date_of_birth": null,
+  "member_id": "MEM-24322",
+  "diagnosis_code": "K21.0",
+  "date_of_service": "2026-06-26",
+  "provider_name": "Valley Medical Associates",
+  "insurance_provider": "Cigna Health Network",
+  "claim_amount": 8113.84
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_021",
+  "patient_name": "Daniel Hernandez",
+  "date_of_birth": "1965-05-13",
+  "member_id": "MEM-49321",
+  "diagnosis_code": "F32.9",
+  "date_of_service": "2024-11-21",
+  "provider_name": "Lakeside Health Center",
+  "insurance_provider": "United Healthcare Solutions",
+  "claim_amount": 288.33
+}

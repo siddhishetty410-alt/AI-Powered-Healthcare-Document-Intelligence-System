@@ -1,0 +1,11 @@
+{
+  "document_id": "document_072",
+  "patient_name": "Daniel Rodriguez",
+  "date_of_birth": "1979-05-07",
+  "member_id": "MEM-41091",
+  "diagnosis_code": "J45.909",
+  "date_of_service": "2025-08-04",
+  "provider_name": "Clearview Diagnostic Center",
+  "insurance_provider": "Kaiser Permanente Plans",
+  "claim_amount": 8685.96
+}

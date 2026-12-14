@@ -1,0 +1,11 @@
+{
+  "document_id": "document_100",
+  "patient_name": "Mary Johnson",
+  "date_of_birth": "1973-05-03",
+  "member_id": "MEM-87867",
+  "diagnosis_code": "M17.11",
+  "date_of_service": "2026-02-20",
+  "provider_name": "Greenfield Medical Group",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 8767.89
+}

@@ -1,0 +1,11 @@
+{
+  "document_id": "document_076",
+  "patient_name": "Nancy Thompson",
+  "date_of_birth": "1975-09-12",
+  "member_id": "MEM-44663",
+  "diagnosis_code": "M17.11",
+  "date_of_service": "2024-07-01",
+  "provider_name": "Metro Health Medical Center",
+  "insurance_provider": "Centene Healthcare",
+  "claim_amount": 5623.5
+}
